@@ -22,6 +22,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&display=swap">
+<!-- Meta Pixel: Pink Promos - Site -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1495086825848172');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1495086825848172&ev=PageView&noscript=1"></noscript>
 <style>
   :root {
     --vinho: #5a0f22;
@@ -149,6 +160,8 @@
     text-underline-offset: 4px;
   }
 
+  .convite .nota { font-size: 13px; line-height: 1.35; }
+
   @media (hover: hover) {
     .botao:hover { background: var(--dourado); }
     .rodape a:hover { color: var(--dourado); }
@@ -193,7 +206,20 @@
       <span>Grátis, saia quando quiser</span>
       <a href="https://www.instagram.com/gaby_indica_/" rel="noopener">@gaby_indica_</a>
     </div>
+    <p class="nota">Usamos cookies da Meta para medir os anúncios e os cliques no botão.</p>
   </div>
 </main>
+<script>
+// Conta cada toque no botão do grupo como evento "Contact" no Pixel da Meta.
+document.querySelectorAll('a.botao').forEach(function (botao) {
+  botao.addEventListener('click', function (e) {
+    var destino = botao.href;
+    try { fbq('track', 'Contact', { content_name: 'gaby_indica_botao' }); } catch (erro) {}
+    // Espera um instante para o evento sair antes de abrir o WhatsApp.
+    e.preventDefault();
+    setTimeout(function () { window.location.href = destino; }, 300);
+  });
+});
+</script>
 </body>
 </html>
