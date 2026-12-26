@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaby Indica</title>
+<meta name="description" content="Os achadinhos que eu indico, com desconto. Entre no meu grupo do WhatsApp, é grátis.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Gaby Indica">
+<meta property="og:description" content="Os achadinhos que eu indico, com desconto. Entre no meu grupo do WhatsApp, é grátis.">
+<meta property="og:url" content="https://gabriellytegon.github.io/">
+<meta property="og:image" content="https://gabriellytegon.github.io/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gaby em frente ao espelho, segurando o celular">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gabriellytegon.github.io/">
+<meta name="theme-color" content="#5a0f22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235a0f22'/%3E%3Ctext x='32' y='46' font-family='Trebuchet MS,Arial,sans-serif' font-size='42' font-weight='700' text-anchor='middle' fill='%23fff'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="foto.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&display=swap">
+<style>
+  :root {
+    --vinho: #5a0f22;
+    --rosado: #f8e6e4;
+    --dourado: #f3d9b0;
+    --whatsapp: #128c4a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--vinho);
+    color: #fff;
+    font-family: Gabarito, "Trebuchet MS", sans-serif;
+    font-weight: 500;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* A foto ocupa o espaço que sobra, para o botão aparecer sem rolar. */
+  main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  .foto {
+    position: relative;
+    flex: 1 1 0;
+    min-height: 230px;
+    overflow: hidden;
+  }
+
+  .foto img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 45% 0;
+  }
+
+  .foto::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 120px;
+    background: linear-gradient(rgba(48, 8, 18, .62), rgba(48, 8, 18, 0));
+  }
+
+  .marca {
+    position: absolute;
+    z-index: 1;
+    top: 22px;
+    left: 24px;
+    margin: 0;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -.5px;
+  }
+
+  .convite {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px 24px 14px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -.4px;
+    text-wrap: balance;
+  }
+
+  .convite p {
+    margin: 0;
+    color: var(--rosado);
+    font-size: 17px;
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+
+  .botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 60px;
+    margin-top: 4px;
+    padding: 10px 20px;
+    border-radius: 16px;
+    background: #fff;
+    color: var(--vinho);
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s, transform .1s;
+  }
+
+  .botao svg { flex: none; width: 28px; height: 28px; fill: var(--whatsapp); }
+  .botao:active { transform: scale(.98); }
+
+  a:focus-visible { outline: 3px solid var(--dourado); outline-offset: 4px; }
+
+  .rodape {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 12px;
+    color: var(--rosado);
+    font-size: 15px;
+  }
+
+  .rodape a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    text-underline-offset: 4px;
+  }
+
+  @media (hover: hover) {
+    .botao:hover { background: var(--dourado); }
+    .rodape a:hover { color: var(--dourado); }
+  }
+
+  /* Tablet deitado e computador: foto de um lado, convite do outro. */
+  @media (min-width: 760px) {
+    main { flex-direction: row; }
+    .foto { flex: 1 1 50%; }
+    .foto img { object-position: 45% 20%; }
+    .marca { top: 36px; left: 40px; font-size: 44px; }
+    .convite { flex: 1 1 50%; justify-content: center; gap: 20px; padding: 40px clamp(40px, 6vw, 96px); }
+    .convite > * { width: 100%; max-width: 460px; }
+    h1 { font-size: clamp(38px, 4.2vw, 52px); }
+    .convite p { font-size: 19px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .botao { transition: none; }
+    .botao:active { transform: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="foto">
+    <p class="marca">Gaby Indica</p>
+    <img src="foto.webp" width="1170" height="1337" alt="Gaby em frente ao espelho, de jaqueta jeans, segurando o celular">
+  </div>
+
+  <div class="convite">
+    <h1>Os achadinhos que eu indico, com desconto</h1>
+    <p>Aviso no meu grupo quando os produtos do perfil entram em promoção, e outras ofertas de beleza também.</p>
+
+    <!-- LINK DO GRUPO: para trocar, altere só o endereço dentro de href="" -->
+    <a class="botao" href="https://chat.whatsapp.com/LINK-DO-GRUPO" rel="noopener">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.8 10 4.9 16 4.9s11 4.9 11 10.9-5 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+      Entrar no meu grupo
+    </a>
+
+    <div class="rodape">
+      <span>Grátis, saia quando quiser</span>
+      <a href="https://www.instagram.com/gaby_indica_/" rel="noopener">@gaby_indica_</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
